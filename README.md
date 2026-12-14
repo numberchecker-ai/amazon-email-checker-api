@@ -11,6 +11,8 @@ The **Amazon Email Checker API** accepts a text file of email addresses, creates
 > [!NOTE]
 > This repository covers the standalone product code `amazon_email` only. Other product codes are outside its scope.
 
+> The sample repeats `activated`. The API guide lists it once. Preserve column positions when reading files with duplicate headers.
+
 ## Product facts
 
 | API fact | Value |
@@ -84,13 +86,17 @@ See the [NumberChecker pricing page](https://numberchecker.ai/pricing). This rep
 
 NumberChecker is not affiliated with the third-party service named by this product family. Use this API only for authorized processing and comply with applicable privacy laws and platform terms.
 
-*Last reviewed: 2026-10-30 · Maintained by NumberChecker.*
+*Documentation updated: 2026-12-14 · Maintained by NumberChecker.*
 
 ## Export header verified 2026-10-30
 
-Current sample CSV columns, in order: `email`, `activated`, `activated`. Preserve case, order, spaces and duplicate column names. Use positional CSV parsing when duplicate headers are present; a dictionary keyed only by header name would lose a column.
+Sample CSV columns, in order: `email`, `activated`, `activated`. Preserve case, order, spaces and duplicate column names. Use positional CSV parsing when duplicate headers are present; a dictionary keyed only by header name would lose a column.
 
-## Upload and billing limits verified 2026-10-30
+## Result retention
+
+Download results within 60 days of task creation. After expiry the status query returns HTTP 410 (`task_expired`) without a download link.
+
+## Upload and billing limits
 
 - `amazon_email`: upload 1–10,000,000 entries; minimum billable quantity 500.
 

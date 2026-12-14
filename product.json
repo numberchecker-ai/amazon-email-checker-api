@@ -42,7 +42,7 @@
         "activated",
         "activated"
       ],
-      "fields_note": "CSV header read from the current signed-in sample endpoint on 2026-10-30; preserve exact order and duplicate names.",
+      "fields_note": "The sample repeats `activated`. The API guide lists it once. Preserve column positions when reading files with duplicate headers.",
       "min_billable_numbers": 500,
       "available": true,
       "product_id": 24
@@ -51,5 +51,5 @@
   "pricing_url": "https://numberchecker.ai/pricing",
   "maintainer": "NumberChecker",
   "license": "MIT",
-  "last_reviewed": "2026-10-30"
+  "last_reviewed": "2026-12-14"
 }
